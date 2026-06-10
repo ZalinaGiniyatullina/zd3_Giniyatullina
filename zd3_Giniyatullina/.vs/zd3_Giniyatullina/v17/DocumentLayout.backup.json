@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\79678\\Desktop\\\u0434\u0437\\\u041C\u0438\u0440\u043E\u0448\\zd3_Giniyatullina\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A3023E87-1FC1-4497-A4CE-E8E6CBB2B7C7}|..\\TestProject1\\TestProject1.csproj|c:\\users\\79678\\desktop\\\u0434\u0437\\\u043C\u0438\u0440\u043E\u0448\\testproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DF2421-E4A8-4609-8AFC-4C6F9D2A3BB1}|zd3_Giniyatullina.csproj|c:\\users\\79678\\desktop\\\u0434\u0437\\\u043C\u0438\u0440\u043E\u0448\\zd3_giniyatullina\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06DF2421-E4A8-4609-8AFC-4C6F9D2A3BB1}|zd3_Giniyatullina.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DF2421-E4A8-4609-8AFC-4C6F9D2A3BB1}|zd3_Giniyatullina.csproj|c:\\users\\79678\\desktop\\\u0434\u0437\\\u043C\u0438\u0440\u043E\u0448\\zd3_giniyatullina\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DF2421-E4A8-4609-8AFC-4C6F9D2A3BB1}|zd3_Giniyatullina.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DF2421-E4A8-4609-8AFC-4C6F9D2A3BB1}|zd3_Giniyatullina.csproj|c:\\users\\79678\\desktop\\\u0434\u0437\\\u043C\u0438\u0440\u043E\u0448\\zd3_giniyatullina\\newcomputer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DF2421-E4A8-4609-8AFC-4C6F9D2A3BB1}|zd3_Giniyatullina.csproj|solutionrelative:newcomputer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DF2421-E4A8-4609-8AFC-4C6F9D2A3BB1}|zd3_Giniyatullina.csproj|c:\\users\\79678\\desktop\\\u0434\u0437\\\u043C\u0438\u0440\u043E\u0448\\zd3_giniyatullina\\computer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DF2421-E4A8-4609-8AFC-4C6F9D2A3BB1}|zd3_Giniyatullina.csproj|solutionrelative:computer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 230,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\79678\\Desktop\\\u0434\u0437\\\u041C\u0438\u0440\u043E\u0448\\TestProject1\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\TestProject1\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\79678\\Desktop\\\u0434\u0437\\\u041C\u0438\u0440\u043E\u0448\\TestProject1\\UnitTest1.cs",
+              "RelativeToolTip": "..\\TestProject1\\UnitTest1.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T06:27:17.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NewComputer.cs",
+              "DocumentMoniker": "C:\\Users\\79678\\Desktop\\\u0434\u0437\\\u041C\u0438\u0440\u043E\u0448\\zd3_Giniyatullina\\NewComputer.cs",
+              "RelativeDocumentMoniker": "NewComputer.cs",
+              "ToolTip": "C:\\Users\\79678\\Desktop\\\u0434\u0437\\\u041C\u0438\u0440\u043E\u0448\\zd3_Giniyatullina\\NewComputer.cs",
+              "RelativeToolTip": "NewComputer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T04:34:16.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Computer.cs",
+              "DocumentMoniker": "C:\\Users\\79678\\Desktop\\\u0434\u0437\\\u041C\u0438\u0440\u043E\u0448\\zd3_Giniyatullina\\Computer.cs",
+              "RelativeDocumentMoniker": "Computer.cs",
+              "ToolTip": "C:\\Users\\79678\\Desktop\\\u0434\u0437\\\u041C\u0438\u0440\u043E\u0448\\zd3_Giniyatullina\\Computer.cs",
+              "RelativeToolTip": "Computer.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAmwGwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T04:29:57.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\79678\\Desktop\\\u0434\u0437\\\u041C\u0438\u0440\u043E\u0448\\zd3_Giniyatullina\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\79678\\Desktop\\\u0434\u0437\\\u041C\u0438\u0440\u043E\u0448\\zd3_Giniyatullina\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-10T04:22:17.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\79678\\Desktop\\\u0434\u0437\\\u041C\u0438\u0440\u043E\u0448\\zd3_Giniyatullina\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\79678\\Desktop\\\u0434\u0437\\\u041C\u0438\u0440\u043E\u0448\\zd3_Giniyatullina\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAADwv40AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T04:22:06.214Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 230,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 230,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 230,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
